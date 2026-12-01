@@ -137,4 +137,20 @@ Each problem includes:
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/lassya2507/leetcode-pattern-journey/tree/master/0141-linked-list-cycle) |
+## Tree
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/lassya2507/leetcode-pattern-journey/tree/master/0226-invert-binary-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/lassya2507/leetcode-pattern-journey/tree/master/0226-invert-binary-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/lassya2507/leetcode-pattern-journey/tree/master/0226-invert-binary-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/lassya2507/leetcode-pattern-journey/tree/master/0226-invert-binary-tree) |
 <!---LeetCode Topics End-->
