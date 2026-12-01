@@ -73,6 +73,7 @@ Each problem includes:
 ## Divide and Conquer
 |  |
 | ------- |
+| [0191-number-of-1-bits](https://github.com/lassya2507/leetcode-pattern-journey/tree/master/0191-number-of-1-bits) |
 | [0347-top-k-frequent-elements](https://github.com/lassya2507/leetcode-pattern-journey/tree/master/0347-top-k-frequent-elements) |
 ## Heap (Priority Queue)
 |  |
@@ -153,4 +154,8 @@ Each problem includes:
 |  |
 | ------- |
 | [0226-invert-binary-tree](https://github.com/lassya2507/leetcode-pattern-journey/tree/master/0226-invert-binary-tree) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/lassya2507/leetcode-pattern-journey/tree/master/0191-number-of-1-bits) |
 <!---LeetCode Topics End-->
