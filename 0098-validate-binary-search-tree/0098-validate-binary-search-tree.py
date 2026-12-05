@@ -5,13 +5,9 @@
 #         self.left = left
 #         self.right = right
 class Solution:
-    def isValidBST(self, root: TreeNode | None) -> bool:
-        def new(low,root,high):
-            if root is None:
-                return True
-            if not (low < root.val < high):
-                return False
-            left_y = new(low,root.left,root.val)
-            right_y = new(root.val,root.right,high)
-            return left_y and right_y
-        return new(float("-inf"), root, float("inf"))
+    def isValidBST(self, root: TreeNode | None, low = float("-inf"),high = float("inf")) -> bool:
+        if root is None:
+            return True
+        if low>=root.val or root.val>=high:
+            return False
+        return self.isValidBST(root.left,low,root.val,) and self.isValidBST(root.right,root.val,high)
