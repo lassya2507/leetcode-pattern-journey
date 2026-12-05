@@ -143,12 +143,14 @@ Each problem includes:
 ## Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/lassya2507/leetcode-pattern-journey/tree/master/0098-validate-binary-search-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/lassya2507/leetcode-pattern-journey/tree/master/0102-binary-tree-level-order-traversal) |
 | [0226-invert-binary-tree](https://github.com/lassya2507/leetcode-pattern-journey/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/lassya2507/leetcode-pattern-journey/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/lassya2507/leetcode-pattern-journey/tree/master/0098-validate-binary-search-tree) |
 | [0226-invert-binary-tree](https://github.com/lassya2507/leetcode-pattern-journey/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/lassya2507/leetcode-pattern-journey/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 ## Breadth-First Search
@@ -159,6 +161,7 @@ Each problem includes:
 ## Binary Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/lassya2507/leetcode-pattern-journey/tree/master/0098-validate-binary-search-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/lassya2507/leetcode-pattern-journey/tree/master/0102-binary-tree-level-order-traversal) |
 | [0226-invert-binary-tree](https://github.com/lassya2507/leetcode-pattern-journey/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/lassya2507/leetcode-pattern-journey/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -169,6 +172,7 @@ Each problem includes:
 ## Binary Search Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/lassya2507/leetcode-pattern-journey/tree/master/0098-validate-binary-search-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/lassya2507/leetcode-pattern-journey/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 ## Binary Lifting
 |  |
